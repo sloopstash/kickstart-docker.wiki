@@ -1,9 +1,10 @@
+## Prerequisites for Docker
 
-This wiki is developed for people to guide on how to use [kickstart-docker](https://github.com/sloopstash/kickstart-docker) repository. All code, configuration and technical things required to work with this repository has been available as open source under name [@sloopstash](https://github.com/sloopstash).
+ This wiki is developed for people to guide on how to use [kickstart-docker](https://github.com/sloopstash/kickstart-docker) repository. All code, configuration and technical things required to work with this repository has been available as open source under name [@sloopstash](https://github.com/sloopstash).
 
-## 
-New to the Sloopstash repository? Follow the instructions [here](https://github.com/sloopstash/kickstart-linux/wiki) to install and configure the tools required for creating and managing Linux virtual machines.
-Please follow the instructions mentioned below to install and configure the tools required for creating and managing Linux virtual machines.
+> [!IMPORTANT]
+Please follow the instructions mentioned in [kickstart-linux](https://github.com/sloopstash/kickstart-linux/wiki) wiki page to install and configure the tools required for creating Linux virtual machines to work on docker.
+
 
 ## Download Docker starter-kit
 ### Windows
