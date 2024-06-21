@@ -43,3 +43,13 @@ $ sudo systemctl daemon-reload
 # Apply configuration changes to Docker service by restarting it.
 $ sudo systemctl restart docker.service
 ```
+## Download Docker starter-kit
+
+```ruby
+
+# Download Docker starter-kit from GitHub to local filesystem path.
+$ sudo git clone https://github.com/sloopstash/kickstart-docker.git /opt/kickstart-docker
+
+# Change ownership of Docker starter-kit directory.
+$ sudo chown -R $USER:$USER /opt/kickstart-docker
+```
