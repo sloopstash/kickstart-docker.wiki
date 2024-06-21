@@ -30,7 +30,7 @@ $ export $VERSION=1.14.0
 $ sudo docker image pull sloopstash/$IMAGE_NAME:$VERSION --platform linux/amd64
 
 # Start interactive container using sloopstash Docker image.
-$ sudo docker container run -t -i --rm sloopstash/$IMAGE_NAME:$VERSION/bin/bash
+$ sudo docker container run -t -i --rm sloopstash/$IMAGE_NAME:$VERSION /bin/bash
 ```
 
 ### Automate build of Docker images using Dockerfile at kickstart-docker repository
