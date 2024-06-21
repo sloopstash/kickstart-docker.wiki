@@ -53,3 +53,5 @@ $ sudo git clone https://github.com/sloopstash/kickstart-docker.git /opt/kicksta
 # Change ownership of Docker starter-kit directory.
 $ sudo chown -R $USER:$USER /opt/kickstart-docker
 ```
+## Container (OCI) image
+- [SloopStash Dockerhub](https://hub.docker.com/u/sloopstash)
