@@ -54,4 +54,45 @@ $ sudo git clone https://github.com/sloopstash/kickstart-docker.git /opt/kicksta
 $ sudo chown -R $USER:$USER /opt/kickstart-docker
 ```
 ## Container (OCI) image
-- [SloopStash Dockerhub](https://hub.docker.com/u/sloopstash)
+- [SloopStash Docker Hub](https://hub.docker.com/u/sloopstash)
+
+## Automate build of Docker images using Dockerfile
+
+### Configure environment variables
+```bash
+# Allowed values for $OS_NAME variable.
+* centos-linux-7
+* ubuntu-linux-18-04
+* ubuntu-linux-22-04
+* amazon-linux-2
+* alma-linux-8
+* alma-linux-9
+* rocky-linux-8
+* rocky-linux-9
+
+# Allowed values for $WORKLOAD and $VERSION variable.
+
+| $WORKLOAD     | $VERSION | $VERSION |
+|---------------|----------|----------|
+| ansible       | 9.1.0    |          |
+| base          | 1.1.1    |          |
+| chef          | 18.3.0   |          |
+| elasticsearch | 8.10.3   |          |
+| hadoop        | 2.10.1   |          |
+| kafka         | 3.2.1    |          |
+| mongo-db      | 4.4.4    | 7.0.2    |
+| nginx         | 1.14.0   | 1.24.0   |
+| node-js       | 14.16.0  | 17.7.1   |
+| php           | 8.3.3    |          |
+| python        | 2.7      | 3.12.0   |
+| redis         | 4.0.9    | 7.2.1    |
+
+# Store environment variables.
+$ export OS_NAME=amazon-linux-2
+$ export WORKLOAD=nginx
+$ export $VERSION=1.14.0
+
+# Build Docker image for using Dockerfile.
+$ sudo docker image build -t sloopstash/$WORKLOAD:v4.0.9 -f image/$WORKLOAD/$VERSION/OS_NAME.dockerfile image/$WORKLOAD/$VERSION/context
+
+```
