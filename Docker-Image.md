@@ -28,6 +28,9 @@ $ export $VERSION=1.14.0
 
 # Pull Docker image from registry (https://hub.docker.com).
 $ sudo docker image pull sloopstash/$IMAGE_NAME:$VERSION --platform linux/amd64
+
+# Start interactive container using sloopstash Docker image.
+$ sudo docker container run -t -i --rm sloopstash/$IMAGE_NAME:$VERSION/bin/bash
 ```
 
 ### Automate build of Docker images using Dockerfile at kickstart-docker repository
@@ -60,6 +63,8 @@ $ export WORKLOAD=nginx
 $ export $VERSION=1.14.0
 
 # Build Docker image for using Dockerfile.
-$ sudo docker image build -t sloopstash/$WORKLOAD:v4.0.9 -f image/$WORKLOAD/$VERSION/OS_NAME.dockerfile image/$WORKLOAD/$VERSION/context
+$ sudo docker image build -t sloopstash/$WORKLOAD:$VERSION -f image/$WORKLOAD/$VERSION/OS_NAME.dockerfile image/$WORKLOAD/$VERSION/context
 
+# Start interactive container using sloopstash Docker image.
+$ sudo docker container run -t -i --rm sloopstash/$WORKLOAD:$VERSION /bin/bash
 ```
