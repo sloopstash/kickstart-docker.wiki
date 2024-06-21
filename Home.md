@@ -56,19 +56,42 @@ $ sudo chown -R $USER:$USER /opt/kickstart-docker
 ## Container (OCI) image
 - [SloopStash Docker Hub](https://hub.docker.com/u/sloopstash)
 
+### Docker image from Docker Hub
+
+```bash
+# Allowed values for $WORKLOAD and $VERSION variable.
+
+| $IMAGE_NAME        | $VERSION |
+|--------------------|----------|
+| centos-linux-7     | v1.1.1   |
+| ubuntu-linux-18-04 | v1.1.1   |
+| ubuntu-linux-22-04 | v1.1.1   |
+| hadoop             | v2.10.1  |
+| kafka              | v3.2.1   |
+| nginx              | v1.14.0  |
+| python             | v2.7     |
+| redis              | v4.0.9   |
+| amazon-linux-2     | v1.1.1   |
+| rocky-linux-8      | v1.1.1   |
+| rocky-linux-9      | v1.1.1   |
+| alma-linux-8       | v1.1.1   |
+| alma-linux-9       | v1.1.1   |
+
+# Store environment variables.
+$ export IMAGE_NAME=amazon-linux-2
+$ export $VERSION=1.14.0
+
+# Pull Docker image from registry (https://hub.docker.com).
+$ sudo docker image pull sloopstash/$IMAGE_NAME:$VERSION --platform linux/amd64
+```
+
 ## Automate build of Docker images using Dockerfile
 
 ### Configure environment variables
 ```bash
+
 # Allowed values for $OS_NAME variable.
-* centos-linux-7
-* ubuntu-linux-18-04
-* ubuntu-linux-22-04
 * amazon-linux-2
-* alma-linux-8
-* alma-linux-9
-* rocky-linux-8
-* rocky-linux-9
 
 # Allowed values for $WORKLOAD and $VERSION variable.
 
