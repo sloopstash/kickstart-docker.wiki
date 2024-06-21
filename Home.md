@@ -56,9 +56,9 @@ $ sudo chown -R $USER:$USER /opt/kickstart-docker
 ## Container (OCI) image
 - [SloopStash Docker Hub](https://hub.docker.com/u/sloopstash)
 
-### Docker image from Docker Hub
-
+### Use Docker image from SloopStash Docker Hub
 ```bash
+# Configure environment variables
 # Allowed values for $WORKLOAD and $VERSION variable.
 
 | $IMAGE_NAME        | $VERSION |
@@ -85,11 +85,10 @@ $ export $VERSION=1.14.0
 $ sudo docker image pull sloopstash/$IMAGE_NAME:$VERSION --platform linux/amd64
 ```
 
-## Automate build of Docker images using Dockerfile
+### Automate build of Docker images using Dockerfile at kickstart-docker repository
 
-### Configure environment variables
 ```bash
-
+# Configure environment variables
 # Allowed values for $OS_NAME variable.
 * amazon-linux-2
 
