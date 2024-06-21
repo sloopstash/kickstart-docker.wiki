@@ -1,0 +1,5 @@
+* [Home](https://github.com/sloopstash/kickstart-docker/wiki)
+* [Source code](https://github.com/sloopstash/kickstart-docker)
+* [Issues and support](https://github.com/sloopstash/kickstart-docker/issues)
+* [Pull requests](https://github.com/sloopstash/kickstart-docker/pulls)
+* [@sloopstash](https://github.com/sloopstash)
