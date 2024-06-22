@@ -1,21 +1,20 @@
 ## Container (OCI) image
 - [SloopStash Docker Hub](https://hub.docker.com/u/sloopstash)
 
-### Use Docker image from SloopStash Docker Hub
-```bash
-# Configure environment variables
-# Allowed values for $WORKLOAD and $VERSION variable.
 
-| $IMAGE_NAME        | $VERSION |
+### Use Docker image from SloopStash Docker Hub
+
+```bash
+# Configure environment variables  
+
+# OS_Image:
+# Allowed values for $OS_NAME and $VERSION variable.
+
+| $OS_NAME           | $VERSION |
 |--------------------|----------|
 | centos-linux-7     | v1.1.1   |
 | ubuntu-linux-18-04 | v1.1.1   |
 | ubuntu-linux-22-04 | v1.1.1   |
-| hadoop             | v2.10.1  |
-| kafka              | v3.2.1   |
-| nginx              | v1.14.0  |
-| python             | v2.7     |
-| redis              | v4.0.9   |
 | amazon-linux-2     | v1.1.1   |
 | rocky-linux-8      | v1.1.1   |
 | rocky-linux-9      | v1.1.1   |
@@ -23,20 +22,44 @@
 | alma-linux-9       | v1.1.1   |
 
 # Store environment variables.
-$ export IMAGE_NAME=amazon-linux-2
-$ export $VERSION=1.14.0
+$ export OS_NAME=amazon-linux-2
+$ export VERSION=v1.1.1  
 
 # Pull Docker image from registry (https://hub.docker.com).
-$ sudo docker image pull sloopstash/$IMAGE_NAME:$VERSION --platform linux/amd64
+$ sudo docker image pull sloopstash/$OS_NAME:$VERSION --platform linux/amd64
 
 # Start interactive container using sloopstash Docker image.
-$ sudo docker container run -t -i --rm sloopstash/$IMAGE_NAME:$VERSION /bin/bash
+$ sudo docker container run -t -i --rm sloopstash/$OS_NAME:$VERSION /bin/bash
+  
+
+# Workload_Image:
+# Allowed values for $WORKLOAD and $VERSION variable.
+
+| $WORKLOAD | $VERSION |
+|-----------|----------|
+| hadoop    | v2.10.1  |
+| kafka     | v3.2.1   |
+| nginx     | v1.14.0  |
+| python    | v2.7     |
+| redis     | v4.0.9   |
+
+# Store environment variables.
+$ export WORKLOAD=nginx 
+$ export VERSION=v1.14.0  
+
+# Pull Docker image from registry (https://hub.docker.com).
+$ sudo docker image pull sloopstash/$WORKLOAD:$VERSION --platform linux/amd64
+
+# Start interactive container using sloopstash Docker image.
+$ sudo docker container run -t -i --rm sloopstash/$WORKLOAD:$VERSION /bin/bash
+
 ```
 
-### Automate build of Docker images using Dockerfile at kickstart-docker repository
+### Automate build of Docker images
 
 ```bash
-# Configure environment variables
+# Configure environment variables  
+
 # Allowed values for $OS_NAME variable.
 * amazon-linux-2
 
@@ -60,10 +83,10 @@ $ sudo docker container run -t -i --rm sloopstash/$IMAGE_NAME:$VERSION /bin/bash
 # Store environment variables.
 $ export OS_NAME=amazon-linux-2
 $ export WORKLOAD=nginx
-$ export $VERSION=1.14.0
+$ export VERSION=1.14.0
 
 # Build Docker image for using Dockerfile.
-$ sudo docker image build -t sloopstash/$WORKLOAD:$VERSION -f image/$WORKLOAD/$VERSION/OS_NAME.dockerfile image/$WORKLOAD/$VERSION/context
+$ sudo docker image build -t sloopstash/$WORKLOAD:$VERSION -f image/$WORKLOAD/$VERSION/$OS_NAME.dockerfile image/$WORKLOAD/$VERSION/context
 
 # Start interactive container using sloopstash Docker image.
 $ sudo docker container run -t -i --rm sloopstash/$WORKLOAD:$VERSION /bin/bash
