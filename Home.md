@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Follow below instructions in Linux machine.
+> >Execute below instructions in Linux machine.
 
 ## Install Docker
 
