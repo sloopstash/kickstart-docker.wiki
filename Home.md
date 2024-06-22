@@ -18,3 +18,14 @@ $ sudo git clone https://github.com/sloopstash/kickstart-docker.git /opt/kicksta
 # Change ownership of Docker starter-kit directory.
 $ sudo chown -R $USER:$USER /opt/kickstart-docker
 ```
+## Install Docker compose
+
+> Execute the below commands in Linux machine.
+
+```bash
+# Install Docker compose package from repository.
+$ sudo apt install docker-compose-plugin
+
+# Check Docker compose version.
+$ sudo docker compose version
+```
