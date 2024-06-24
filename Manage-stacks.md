@@ -4,12 +4,6 @@
 # Switch to Docker starter-kit directory.
 $ cd /opt/kickstart-docker
 
-# Download sample CRM app from GitHub to local filesystem path.
-$ sudo git clone https://github.com/sloopstash/kickstart-flask.git /opt/sloopstash-crm-app
-
-# Change ownership of sample CRM app directory.
-$ sudo chown -R $USER:$USER /opt/sloopstash-crm-app
-
 # Add entries in /etc/hosts file to resolve hostnames for IP addresses.
 $ sudo nano /etc/hosts
 192.168.101.5          app.crm.sloopstash.dv app-static.crm.sloopstash.dv
