@@ -34,7 +34,7 @@ $ cd /opt/kickstart-docker
 
 # Add entries in /etc/hosts file to resolve hostnames for IP addresses.
 $ sudo nano /etc/hosts
-192.168.101.5          app.ctm.sloopstash.dv app-static.ctm.sloopstash.dv
+192.168.101.5          app.ctm.sloopstash.dv  app-static.ctm.sloopstash.dv
 192.168.101.5          app.ctm.sloopstash.qaa app-static.ctm.sloopstash.qaa
 192.168.101.5          app.ctm.sloopstash.qab app-static.ctm.sloopstash.qab
 
