@@ -88,6 +88,9 @@ $ sudo docker container run -t -i --rm sloopstash/$WORKLOAD:$VERSION /bin/bash
 | python        | 2.7      | 3.12.0   |
 | redis         | 4.0.9    | 7.2.1    |
 
+# Switch to Docker starter-kit directory.
+$ cd /opt/kickstart-docker
+
 # Store environment variables.
 $ export OS_NAME=amazon-linux-2
 $ export WORKLOAD=nginx
