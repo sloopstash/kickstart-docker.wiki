@@ -5,7 +5,7 @@
 ```bash
 # Add entries in C:\Windows\System32\drivers\etc\hosts file to resolve hostnames for IP addresses.
 $ notepad C:\Windows\System32\drivers\etc\hosts
-192.168.101.5          app.crm.sloopstash.dv app-static.crm.sloopstash.dv
+192.168.101.5          app.crm.sloopstash.dv  app-static.crm.sloopstash.dv
 192.168.101.5          app.crm.sloopstash.qaa app-static.crm.sloopstash.qaa
 192.168.101.5          app.crm.sloopstash.qab app-static.crm.sloopstash.qab
 ```
@@ -15,7 +15,7 @@ $ notepad C:\Windows\System32\drivers\etc\hosts
 ```bash    
 # Add entries in /etc/hosts file to resolve hostnames for IP addresses.
 $ sudo nano /etc/hosts
-192.168.101.5          app.crm.sloopstash.dv app-static.crm.sloopstash.dv
+192.168.101.5          app.crm.sloopstash.dv  app-static.crm.sloopstash.dv
 192.168.101.5          app.crm.sloopstash.qaa app-static.crm.sloopstash.qaa
 192.168.101.5          app.crm.sloopstash.qab app-static.crm.sloopstash.qab
 ```
@@ -25,7 +25,7 @@ $ sudo nano /etc/hosts
 ```bash
 # Add entries in /etc/hosts file to resolve hostnames for IP addresses.
 $ sudo nano /etc/hosts
-192.168.101.5          app.crm.sloopstash.dv app-static.crm.sloopstash.dv
+192.168.101.5          app.crm.sloopstash.dv  app-static.crm.sloopstash.dv
 192.168.101.5          app.crm.sloopstash.qaa app-static.crm.sloopstash.qaa
 192.168.101.5          app.crm.sloopstash.qab app-static.crm.sloopstash.qab
 ```
@@ -50,7 +50,7 @@ $ sudo docker compose -f compose/crm.yml --env-file compose/QAB.env -p sloopstas
 
 # Access Bash shell of existing Docker container
 $ sudo docker container ls
-$ sudo docker container exec -ti sloopstash-dev-crm-redis /bin/bash
+$ sudo docker container exec -ti sloopstash-dev-crm-redis-1 /bin/bash
 $ ps -ef
 $ exit
 
