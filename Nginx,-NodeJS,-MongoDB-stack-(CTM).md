@@ -54,9 +54,9 @@ $ ps -ef
 $ exit
 
 # If everything is fine, you can access the Nginx service of each environment by using the URLs, 
-http://app.ctm.sloopstash.dv:9001/dashboard,
-http://app.ctm.sloopstash.qaa:9002/dashboard, 
-http://app.ctm.sloopstash.qab:9003/dashboard.
+http://app.ctm.sloopstash.dv:8011/dashboard,
+http://app.ctm.sloopstash.qaa:8012/dashboard, 
+http://app.ctm.sloopstash.qab:8013/dashboard.
 
 # Stop containers using Docker compose.
 $ sudo docker compose -f compose/ctm.yml --env-file compose/DEV.env -p sloopstash-dev-ctm down
