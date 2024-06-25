@@ -1,4 +1,4 @@
-> [!IMPORTANT]
+> [!TIP]
 > >Execute below instructions with [Docker](https://github.com/sloopstash/kickstart-docker/wiki).
 
 ## Docker Hub
