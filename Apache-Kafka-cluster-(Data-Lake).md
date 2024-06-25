@@ -17,7 +17,7 @@ $ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/QAB
 ## Manage Environment
 
 ```bash
-# Check existing Docker container
+# Check existing Docker containers
 $ sudo docker container ls
 
 # Access Bash shell of existing Controller Docker container
