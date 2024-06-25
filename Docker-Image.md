@@ -1,12 +1,11 @@
 
-### Use Container (OCI) image from SloopStash Docker Hub
+## Docker Hub
 
 - [SloopStash Docker Hub](https://hub.docker.com/u/sloopstash)
 
+#### OS_Image
 ```bash
 # Configure environment variables  
-
-# OS_Image:
 # Allowed values for $OS_NAME and $VERSION variable.
 
 | $OS_NAME           | $VERSION |
@@ -33,11 +32,12 @@ $ sudo docker image pull sloopstash/$OS_NAME:$VERSION --platform linux/amd64
 # Start interactive container using sloopstash Docker image.
 $ sudo docker container run -t -i --rm sloopstash/$OS_NAME:$VERSION /bin/bash
 ```
-  
+
+#### Workload_Image
 ```bash
 # Configure environment variables  
 
-# Workload_Image:
+
 # Allowed values for $WORKLOAD and $VERSION variable.
 
 | $WORKLOAD | $VERSION |
@@ -63,7 +63,7 @@ $ sudo docker container run -t -i --rm sloopstash/$WORKLOAD:$VERSION /bin/bash
 
 ```
 
-### Automate build of Container (OCI) images
+## Automate build of Docker images
 
 ```bash
 # Configure environment variables  
