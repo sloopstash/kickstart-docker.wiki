@@ -25,9 +25,9 @@ $ sudo docker container exec -ti sloopstash-dev-data-lake-kafka-controller-1-1 /
 $ cd /usr/local/lib/kafka
 $ ./bin/kafka-metadata-shell.sh --snapshot /opt/kafka/data/__cluster_metadata-0/00000000000000000000.log
 $ ls
-$ cat brokers/1000/registration
-$ cat brokers/1001/registration
-$ cat brokers/1002/registration
+$ cat brokers/4/registration
+$ cat brokers/5/registration
+$ cat brokers/6/registration
 $ cat metadataQuorum/leader
 $ exit
 
