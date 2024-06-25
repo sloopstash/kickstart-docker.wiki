@@ -24,6 +24,9 @@
 $ export OS_NAME=amazon-linux-2
 $ export VERSION=v1.1.1  
 
+# Switch to Docker starter-kit directory.
+$ cd /opt/kickstart-docker
+
 # Pull Docker image from registry (https://hub.docker.com).
 $ sudo docker image pull sloopstash/$OS_NAME:$VERSION --platform linux/amd64
 
@@ -48,6 +51,9 @@ $ sudo docker container run -t -i --rm sloopstash/$OS_NAME:$VERSION /bin/bash
 # Store environment variables.
 $ export WORKLOAD=nginx 
 $ export VERSION=v1.14.0  
+
+# Switch to Docker starter-kit directory.
+$ cd /opt/kickstart-docker
 
 # Pull Docker image from registry (https://hub.docker.com).
 $ sudo docker image pull sloopstash/$WORKLOAD:$VERSION --platform linux/amd64
