@@ -49,14 +49,14 @@ $ sudo docker compose -f compose/ctm.yml --env-file compose/QAB.env -p sloopstas
 ```bash
 # Access Bash shell of existing Docker container
 $ sudo docker container ls
-$ sudo docker container exec -ti sloopstash-dev-ctm-nginx /bin/bash
+$ sudo docker container exec -ti sloopstash-dev-ctm-mongo-db-1 /bin/bash
 $ ps -ef
 $ exit
 
 # If everything is fine, you can access the Nginx service of each environment by using the URLs, 
-http://app.ctm.sloopstash.dv:8001/dashboard,
-http://app.ctm.sloopstash.qaa:8002/dashboard, 
-http://app.ctm.sloopstash.qab:8003/dashboard.
+http://app.ctm.sloopstash.dv:9001/dashboard,
+http://app.ctm.sloopstash.qaa:9002/dashboard, 
+http://app.ctm.sloopstash.qab:9003/dashboard.
 
 # Stop containers using Docker compose.
 $ sudo docker compose -f compose/ctm.yml --env-file compose/DEV.env -p sloopstash-dev-ctm down
