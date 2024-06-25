@@ -38,8 +38,6 @@ $ sudo docker container run -t -i --rm sloopstash/$OS_NAME:$VERSION /bin/bash
 #### Workload Image
 ```bash
 # Configure environment variables  
-
-
 # Allowed values for $WORKLOAD and $VERSION variable.
 
 | $WORKLOAD | $VERSION |
@@ -69,7 +67,6 @@ $ sudo docker container run -t -i --rm sloopstash/$WORKLOAD:$VERSION /bin/bash
 
 ```bash
 # Configure environment variables  
-
 # Allowed values for $OS_NAME variable.
 * amazon-linux-2
 
