@@ -30,6 +30,9 @@ $ sudo nano /etc/hosts
 192.168.101.5          app.crm.sloopstash.qab app-static.crm.sloopstash.qab
 ```
 
+> [!IMPORTANT]
+> >Execute below instructions in [Linux VM machine](https://github.com/sloopstash/kickstart-linux/wiki/Manage-Linux-virtual-machines).
+
 ## Bootstrap Environment
 
 ```bash
