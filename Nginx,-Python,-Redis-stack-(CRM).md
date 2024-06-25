@@ -63,5 +63,8 @@ http://app.crm.sloopstash.qab:8003/dashboard.
 $ sudo docker compose -f compose/crm.yml --env-file compose/DEV.env -p sloopstash-dev-crm down
 $ sudo docker compose -f compose/crm.yml --env-file compose/QAA.env -p sloopstash-qaa-crm down
 $ sudo docker compose -f compose/crm.yml --env-file compose/QAB.env -p sloopstash-qab-crm down
+
+# Delete volumes and network.
+$ sudo docker volume prune -a
 ```
 
