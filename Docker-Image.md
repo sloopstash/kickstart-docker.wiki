@@ -3,7 +3,7 @@
 
 - [SloopStash Docker Hub](https://hub.docker.com/u/sloopstash)
 
-#### OS_Image
+#### OS Image
 ```bash
 # Configure environment variables  
 # Allowed values for $OS_NAME and $VERSION variable.
@@ -33,7 +33,7 @@ $ sudo docker image pull sloopstash/$OS_NAME:$VERSION --platform linux/amd64
 $ sudo docker container run -t -i --rm sloopstash/$OS_NAME:$VERSION /bin/bash
 ```
 
-#### Workload_Image
+#### Workload Image
 ```bash
 # Configure environment variables  
 
