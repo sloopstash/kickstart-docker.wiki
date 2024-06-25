@@ -30,7 +30,10 @@ $ sudo docker image pull sloopstash/$OS_NAME:$VERSION --platform linux/amd64
 
 # Start interactive container using sloopstash Docker image.
 $ sudo docker container run -t -i --rm sloopstash/$OS_NAME:$VERSION /bin/bash
+```
   
+```bash
+# Configure environment variables  
 
 # Workload_Image:
 # Allowed values for $WORKLOAD and $VERSION variable.
