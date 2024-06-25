@@ -33,10 +33,7 @@ $ exit
 
 # Access Bash shell of existing Broker Docker container and also follow similar steps in other environments broker-1 container. 
 $ sudo docker container exec -ti sloopstash-dev-data-lake-kafka-broker-1-1 /bin/bash
-$ cd /usr/local/lib/kafka
-$ ./bin/kafka-topics.sh --create --topic activity-tracking --if-not-exists --partitions 3 --replication-factor 2 --bootstrap-server 0.0.0.0:9092
-$ ./bin/kafka-console-producer.sh --topic activity-tracking --bootstrap-server 0.0.0.0:9092
-$ ./bin/kafka-console-consumer.sh --topic activity-tracking --from-beginning --bootstrap-server 0.0.0.0:9092
+$ ps -ef
 $ exit
 
 # Stop containers using Docker compose.
