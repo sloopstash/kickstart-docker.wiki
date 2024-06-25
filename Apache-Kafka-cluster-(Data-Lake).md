@@ -20,7 +20,7 @@ $ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/QAB
 # Check existing Docker containers
 $ sudo docker container ls
 
-# Access Bash shell of existing Controller Docker container
+# Access Bash shell of existing Controller Docker container and follow similar steps in other environments controller-1 container. 
 $ sudo docker container exec -ti sloopstash-dev-data-lake-kafka-controller-1-1 /bin/bash
 $ cd /usr/local/lib/kafka
 $ ./bin/kafka-metadata-shell.sh --snapshot /opt/kafka/data/__cluster_metadata-0/00000000000000000000.log
@@ -31,7 +31,7 @@ $ cat brokers/6/registration
 $ cat metadataQuorum/leader
 $ exit
 
-# Access Bash shell of existing Broker Docker container
+# Access Bash shell of existing Broker Docker container and also follow similar steps in other environments broker-1 container. 
 $ sudo docker container exec -ti sloopstash-dev-data-lake-kafka-broker-1-1 /bin/bash
 $ cd /usr/local/lib/kafka
 $ ./bin/kafka-topics.sh --create --topic activity-tracking --if-not-exists --partitions 3 --replication-factor 2 --bootstrap-server 0.0.0.0:9092
