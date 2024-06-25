@@ -1,6 +1,6 @@
 
 > [!IMPORTANT]
-> >Execute below instructions in [Linux VM machine](https://github.com/sloopstash/kickstart-linux/wiki/Manage-Linux-virtual-machines).
+> >Execute below instructions in [Linux VM machine](https://github.com/sloopstash/kickstart-linux/wiki/Manage-Linux-virtual-machines) with [Docker](https://github.com/sloopstash/kickstart-docker/wiki).
 
 ## Bootstrap Environment
 
