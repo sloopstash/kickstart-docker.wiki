@@ -1,8 +1,7 @@
-## Container (OCI) image
+
+### Use Container (OCI) image from SloopStash Docker Hub
+
 - [SloopStash Docker Hub](https://hub.docker.com/u/sloopstash)
-
-
-### Use Docker image from SloopStash Docker Hub
 
 ```bash
 # Configure environment variables  
@@ -58,7 +57,7 @@ $ sudo docker container run -t -i --rm sloopstash/$WORKLOAD:$VERSION /bin/bash
 
 ```
 
-### Automate build of Docker images
+### Automate build of Container (OCI) images
 
 ```bash
 # Configure environment variables  
