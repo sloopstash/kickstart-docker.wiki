@@ -1,5 +1,5 @@
 > [!TIP] 
->>Execute below instructions in [Linux VM machine](https://github.com/sloopstash/kickstart-linux/wiki/Manage-Linux-virtual-machines).
+>> If you have a host machine other than Linux operating system, then you execute below instructions in [Linux VM machine](https://github.com/sloopstash/kickstart-linux/wiki/Manage-Linux-virtual-machines).
 
 ## Install Docker
 
