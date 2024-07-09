@@ -63,7 +63,6 @@ $ sudo docker container run -t -i --rm sloopstash/$WORKLOAD:$VERSION /bin/bash
 ```
 
 ## Automate build of Docker images
-
 ```bash
 # Configure environment variables  
 # Allowed values for $OS_NAME variable.

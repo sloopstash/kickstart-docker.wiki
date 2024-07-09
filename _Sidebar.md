@@ -1,5 +1,5 @@
 * [Home](https://github.com/sloopstash/kickstart-docker/wiki)
-* [Docker Image](https://github.com/sloopstash/kickstart-docker/wiki/Docker-Image)
+* [Docker/OCI images](https://github.com/sloopstash/kickstart-docker/wiki/Docker-Image
 * [Nginx, Python, Redis stack (CRM)](https://github.com/sloopstash/kickstart-docker/wiki/Nginx,-Python,-Redis-stack-(CRM))
 * [Nginx, NodeJS, MongoDB stack (CTM)](https://github.com/sloopstash/kickstart-docker/wiki/Nginx,-NodeJS,-MongoDB-stack-(CTM))
 * [Apache Kafka cluster (Data Lake)](https://github.com/sloopstash/kickstart-docker/wiki/Apache-Kafka-cluster-(Data-Lake))
