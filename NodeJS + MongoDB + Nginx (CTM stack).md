@@ -1,5 +1,5 @@
 ## Modify hosts
-> [!IMPORTANT]
+> [!WARNING]
 > Execute the below commands in your Windows, Mac, or Linux host machine.
 
 ### Windows
@@ -28,6 +28,9 @@ $ sudo nano /etc/hosts
 
 
 ## Configure environment variables
+> [!IMPORTANT]
+> Execute the below commands inside a Linux machine.
+
 ```bash
 # Allowed values for $ENVIRONMENT variable.
 * dev
@@ -37,6 +40,7 @@ $ sudo nano /etc/hosts
 # Store environment variables.
 $ export ENVIRONMENT=dev
 ```
+
 
 ## Bootstrap environment
 > [!IMPORTANT]
@@ -51,9 +55,9 @@ $ cd /opt/kickstart-docker
 $ sudo docker compose -f compose/ctm.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-ctm up -d
 ```
 
-DEV environment: http://app.ctm.sloopstash.dv:8001/dashboard
-QAA environment: http://app.ctm.sloopstash.qaa:8002/dashboard
-QAB environment: http://app.ctm.sloopstash.qab:8003/dashboard
+- DEV environment: http://app.ctm.sloopstash.dv:8001/dashboard
+- QAA environment: http://app.ctm.sloopstash.qaa:8002/dashboard
+- QAB environment: http://app.ctm.sloopstash.qab:8003/dashboard
 
 
 ## Manage environment

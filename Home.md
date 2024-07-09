@@ -1,13 +1,10 @@
-> [!TIP]
->> If you have a host machine other than Linux operating system, then you execute below instructions in [Linux VM machine](https://github.com/sloopstash/kickstart-linux/wiki/Manage-Linux-virtual-machines).
-
-## Install Docker
-
-- [Linux (Debian)](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-docker-on-linux-ubuntu-18-04-desktop-machine)
-- [Linux (RPM)](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-docker-on-linux-centos-7-server-machine)
+> [!WARNING]
+> If you have a Windows or Mac host machine, you must [build a Linux VM](https://github.com/sloopstash/kickstart-linux) to use our Docker starter kit. Suppose, you have a Linux host machine, you don't have to make a Linux VM to use our Docker starter kit.
 
 
 ## Download Docker starter-kit
+> [!IMPORTANT]
+> Execute the below commands inside a Linux machine.
 
 ```bash
 # Download Docker starter-kit from GitHub to local filesystem path.
@@ -18,12 +15,9 @@ $ sudo chown -R $USER:$USER /opt/kickstart-docker
 ```
 
 
-## Install Docker compose
+## Install Docker
+> [!IMPORTANT]
+> Execute the below commands inside a Linux machine.
 
-```bash
-# Install Docker compose package from repository.
-$ sudo apt install docker-compose-plugin
-
-# Check Docker compose version.
-$ sudo docker compose version
-```
+- [Linux (Debian)](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-docker-on-linux-ubuntu-18-04-desktop-machine)
+- [Linux (RPM)](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-docker-on-linux-centos-7-server-machine)

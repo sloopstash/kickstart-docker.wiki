@@ -1,4 +1,7 @@
 ## Configure environment variables
+> [!IMPORTANT]
+> Execute the below commands inside a Linux machine.
+
 ```bash
 # Allowed values for $ENVIRONMENT variable.
 * dev
@@ -8,6 +11,7 @@
 # Store environment variables.
 $ export ENVIRONMENT=dev
 ```
+
 
 ## Bootstrap environment
 > [!IMPORTANT]
