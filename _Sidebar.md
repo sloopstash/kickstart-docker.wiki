@@ -1,8 +1,9 @@
 * [Home](https://github.com/sloopstash/kickstart-docker/wiki)
-* [Docker/OCI images](https://github.com/sloopstash/kickstart-docker/wiki/Docker-Image
-* [Nginx, Python, Redis stack (CRM)](https://github.com/sloopstash/kickstart-docker/wiki/Nginx,-Python,-Redis-stack-(CRM))
-* [Nginx, NodeJS, MongoDB stack (CTM)](https://github.com/sloopstash/kickstart-docker/wiki/Nginx,-NodeJS,-MongoDB-stack-(CTM))
-* [Apache Kafka cluster (Data Lake)](https://github.com/sloopstash/kickstart-docker/wiki/Apache-Kafka-cluster-(Data-Lake))
+* [Docker/OCI images](https://github.com/sloopstash/kickstart-docker/wiki/Docker-(OCI)-images)
+* [Python + Redis + Nginx (CRM stack)](https://github.com/sloopstash/kickstart-docker/wiki/Python---Redis---Nginx-(CRM-stack))
+* [NodeJS + MongoDB + Nginx (CTM stack)](https://github.com/sloopstash/kickstart-docker/wiki/NodeJS---MongoDB---Nginx-(CTM-stack))
+* [Apache Hadoop cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Apache-Hadoop-cluster-(Data-Lake-stack))
+* [Apache Kafka cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Apache-Kafka-cluster-(Data-Lake-stack))
 * [Source code](https://github.com/sloopstash/kickstart-docker)
 * [Issues and support](https://github.com/sloopstash/kickstart-docker/issues)
 * [Pull requests](https://github.com/sloopstash/kickstart-docker/pulls)
