@@ -23,13 +23,13 @@ $ export ENVIRONMENT=dev
 $ cd /opt/kickstart-docker
 
 # Provision Docker/OCI containers for Kafka nodes using Docker compose.
-$ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake up -d
+$ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-c2 up -d
 ```
 
 ### Apache Kafka
 ```bash
 # Access Bash shell of existing Docker/OCI container running Kafka controller node.
-$ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-kafka-controller-1-1 /bin/bash
+$ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-c2-kafka-controller-1-1 /bin/bash
 
 # Switch to Kafka source directory.
 $ cd /usr/local/lib/kafka
@@ -53,9 +53,9 @@ $ ./bin/kafka-metadata-shell.sh --snapshot /opt/kafka/data/__cluster_metadata-0/
 $ cd /opt/kickstart-docker
 
 # Stop Docker/OCI containers of Kafka nodes using Docker compose.
-$ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake down
+$ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-c2 down
 
 # Restart Docker/OCI containers of Kafka nodes using Docker compose.
-$ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake restart
+$ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-c2 restart
 ```
 
