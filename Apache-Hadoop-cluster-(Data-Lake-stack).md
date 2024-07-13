@@ -23,13 +23,13 @@ $ export ENVIRONMENT=dev
 $ cd /opt/kickstart-docker
 
 # Provision Docker/OCI containers for Hadoop nodes using Docker compose.
-$ sudo docker compose -f compose/data-lake/hadoop/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake up -d
+$ sudo docker compose -f compose/data-lake/hadoop/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-c1 up -d
 ```
 
 ### Apache Hadoop
 ```bash
 # Access Bash shell of existing Docker/OCI container running Hadoop name node.
-$ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-hadoop-name-1-1 /bin/bash
+$ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-c1-hadoop-name-1-1 /bin/bash
 
 # List Hadoop data nodes.
 $ hdfs dfsadmin -report
@@ -46,9 +46,9 @@ $ hdfs dfsadmin -report
 $ cd /opt/kickstart-docker
 
 # Stop Docker/OCI containers of Hadoop nodes using Docker compose.
-$ sudo docker compose -f compose/data-lake/hadoop/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake down
+$ sudo docker compose -f compose/data-lake/hadoop/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-c1 down
 
 # Restart Docker/OCI containers of Hadoop nodes using Docker compose.
-$ sudo docker compose -f compose/data-lake/hadoop/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake restart
+$ sudo docker compose -f compose/data-lake/hadoop/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-c1 restart
 ```
 
