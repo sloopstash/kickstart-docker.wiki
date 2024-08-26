@@ -16,8 +16,4 @@ $ sudo chown -R $USER:$USER /opt/kickstart-docker
 
 
 ## Install Docker
-> [!IMPORTANT]
-> Execute the below commands inside a Linux machine.
-
-- [Linux (Debian)](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-docker-on-linux-ubuntu-18-04-desktop-machine)
-- [Linux (RPM)](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-docker-on-linux-centos-7-server-machine)
+- [How to install Docker on Linux?](https://sloopstash.com/knowledge-base/how-to-install-docker-on-linux.html)
