@@ -1,38 +1,36 @@
 ## Configure environment variables
-> [!IMPORTANT]
-> Execute the below commands inside a Linux machine.
-
-```bash
+### Supported environment variables
+```ini
 # Allowed values for $ENVIRONMENT variable.
 * dev
 * qaa
 * qab
+```
 
+### Set environment variables
+```bash
 # Store environment variables.
 $ export ENVIRONMENT=dev
 ```
 
 
-## Bootstrap environment
-> [!IMPORTANT]
-> Execute the below commands inside a Linux machine.
-
+## Bootstrap Data Lake stack (Kafka cluster) environment
 ### Docker
 > [!WARNING]
-> Atleast 2 GB RAM is required in the Linux machine to avoid JVM memory pressure while running this 6-node Kafka cluster.
+> The Linux machine must have at least 2 GB RAM to avoid JVM memory pressure while running this 6-node Kafka cluster.
 
 ```bash
 # Switch to Docker starter-kit directory.
 $ cd /opt/kickstart-docker
 
-# Provision Docker/OCI containers for Kafka nodes using Docker compose.
+# Provision OCI containers for Data Lake stack (Kafka cluster) workloads using Docker compose.
 $ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-s2 up -d
 ```
 
-### Apache Kafka
+### Kafka
 #### Verify Kafka cluster
 ```bash
-# Access Bash shell of existing Docker/OCI container running Kafka controller node 1.
+# Access Bash shell of existing OCI container running Kafka controller node 1.
 $ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-s2-kafka-controller-1-1 /bin/bash
 
 # Switch to Kafka source directory.
@@ -51,7 +49,7 @@ $ exit
 
 #### Create Kafka topic
 ```bash
-# Access Bash shell of existing Docker/OCI container running Kafka broker node 1.
+# Access Bash shell of existing OCI container running Kafka broker node 1.
 $ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-s2-kafka-broker-1-1 /bin/bash
 
 # Switch to Kafka source directory.
@@ -66,7 +64,7 @@ $ exit
 
 #### Write or publish message to Kafka topic
 ```bash
-# Access Bash shell of existing Docker/OCI container running Kafka broker node 2.
+# Access Bash shell of existing OCI container running Kafka broker node 2.
 $ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-s2-kafka-broker-2-1 /bin/bash
 
 # Switch to Kafka source directory.
@@ -83,7 +81,7 @@ $ exit
 
 #### Read or stream message from Kafka topic
 ```bash
-# Access Bash shell of existing Docker/OCI container running Kafka broker node 3.
+# Access Bash shell of existing OCI container running Kafka broker node 3.
 $ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-s2-kafka-broker-3-1 /bin/bash
 
 # Switch to Kafka source directory.
@@ -97,19 +95,16 @@ $ exit
 ```
 
 
-## Manage environment
-> [!IMPORTANT]
-> Execute the below commands inside a Linux machine.
-
+## Manage Data Lake stack (Kafka cluster) environments
 ### Docker
 ```bash
 # Switch to Docker starter-kit directory.
 $ cd /opt/kickstart-docker
 
-# Stop Docker/OCI containers of Kafka nodes using Docker compose.
+# Stop OCI containers of Data Lake stack (Kafka cluster) workloads using Docker compose.
 $ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-s2 down
 
-# Restart Docker/OCI containers of Kafka nodes using Docker compose.
+# Restart OCI containers of Data Lake stack (Kafka cluster) workloads using Docker compose.
 $ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-s2 restart
 ```
 

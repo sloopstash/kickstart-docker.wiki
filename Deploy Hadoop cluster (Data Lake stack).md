@@ -1,38 +1,36 @@
 ## Configure environment variables
-> [!IMPORTANT]
-> Execute the below commands inside a Linux machine.
-
-```bash
+### Supported environment variables
+```ini
 # Allowed values for $ENVIRONMENT variable.
 * dev
 * qaa
 * qab
+```
 
+### Set environment variables
+```bash
 # Store environment variables.
 $ export ENVIRONMENT=dev
 ```
 
 
-## Bootstrap environment
-> [!IMPORTANT]
-> Execute the below commands inside a Linux machine.
-
+## Bootstrap Data Lake stack (Hadoop cluster) environment
 ### Docker
 > [!WARNING]
-> Atleast 1.5 GB RAM is required in the Linux machine to avoid JVM memory pressure while running this 4-node Hadoop cluster.
+> The Linux machine must have at least 1.5 GB RAM to avoid JVM memory pressure while running this 4-node Hadoop cluster.
 
 ```bash
 # Switch to Docker starter-kit directory.
 $ cd /opt/kickstart-docker
 
-# Provision Docker/OCI containers for Hadoop nodes using Docker compose.
+# Provision OCI containers for Data Lake stack (Hadoop cluster) workloads using Docker compose.
 $ sudo docker compose -f compose/data-lake/hadoop/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-s1 up -d
 ```
 
-### Apache Hadoop
+### Hadoop
 #### Verify Hadoop cluster
 ```bash
-# Access Bash shell of existing Docker/OCI container running Hadoop name node 1.
+# Access Bash shell of existing OCI container running Hadoop name node 1.
 $ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-s1-hadoop-name-1-1 /bin/bash
 
 # List Hadoop data nodes.
@@ -44,7 +42,7 @@ $ exit
 
 #### Write data to HDFS filesystem
 ```bash
-# Access Bash shell of existing Docker/OCI container running Hadoop data node 1.
+# Access Bash shell of existing OCI container running Hadoop data node 1.
 $ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-s1-hadoop-data-1-1 /bin/bash
 
 # Write data to HDFS filesystem.
@@ -59,7 +57,7 @@ $ exit
 
 #### Read data from HDFS filesystem
 ```bash
-# Access Bash shell of existing Docker/OCI container running Hadoop data node 2.
+# Access Bash shell of existing OCI container running Hadoop data node 2.
 $ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-s1-hadoop-data-2-1 /bin/bash
 
 # Read data from HDFS filesystem.
@@ -71,19 +69,16 @@ $ exit
 ```
 
 
-## Manage environment
-> [!IMPORTANT]
-> Execute the below commands inside a Linux machine.
-
+## Manage Data Lake stack (Hadoop cluster) environments
 ### Docker
 ```bash
 # Switch to Docker starter-kit directory.
 $ cd /opt/kickstart-docker
 
-# Stop Docker/OCI containers of Hadoop nodes using Docker compose.
+# Stop OCI containers of Data Lake stack (Hadoop cluster) workloads using Docker compose.
 $ sudo docker compose -f compose/data-lake/hadoop/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-s1 down
 
-# Restart Docker/OCI containers of Hadoop nodes using Docker compose.
+# Restart OCI containers of Data Lake stack (Hadoop cluster) workloads using Docker compose.
 $ sudo docker compose -f compose/data-lake/hadoop/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-s1 restart
 ```
 

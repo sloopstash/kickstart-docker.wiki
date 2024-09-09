@@ -1,10 +1,16 @@
-> [!WARNING]
-> If you have a Windows or Mac host machine, you must [build a Linux VM](https://github.com/sloopstash/kickstart-linux) to use our Docker starter kit. Suppose, you have a Linux host machine, you don't have to make a Linux VM to use our Docker starter kit.
+## Deploy Linux VM
+- [How to automate and deploy Linux VMs on Windows, Mac, and Linux?](https://sloopstash.com/blog/how-to-automate-and-deploy-linux-vms-on-windows-mac-and-linux.html)
 
 
-## Download Docker starter-kit
-> [!IMPORTANT]
-> Execute the below commands inside a Linux machine.
+## Install Docker
+- [How to install Docker on Linux?](https://sloopstash.com/knowledge-base/how-to-install-docker-on-linux.html)
+
+
+## Setup Docker starter-kit
+You can use the following commands to setup our Docker starter-kit in any Linux-based operating system.
+
+1. Open the terminal.
+2. Execute the below commands in the terminal to setup our Docker starter-kit.
 
 ```bash
 # Download Docker starter-kit from GitHub to local filesystem path.
@@ -14,10 +20,3 @@ $ sudo git clone https://github.com/sloopstash/kickstart-docker.git /opt/kicksta
 $ sudo chown -R $USER:$USER /opt/kickstart-docker
 ```
 
-
-## Install Docker
-> [!IMPORTANT]
-> Execute the below commands inside a Linux machine.
-
-- [Linux (Debian)](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-docker-on-linux-ubuntu-18-04-desktop-machine)
-- [Linux (RPM)](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-docker-on-linux-centos-7-server-machine)

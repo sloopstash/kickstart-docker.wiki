@@ -1,2 +1,4 @@
-![SloopStash logo](https://github.com/sloopstash/.github/blob/master/logo/transparent/vertical/light-1x.png)
-> A cloud software provider, open source contributor, to boost productivity & infrastructure security of IT, remote teams.
+![](https://github.com/sloopstash/.github/blob/master/asset/image/logo/transparent/vertical/light-1x.png)
+
+> Secure your IT infrastructure, source code, servers, and teams with our B2B SaaS, open source software, technology solutions, and training.
+
