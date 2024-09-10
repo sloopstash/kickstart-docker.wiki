@@ -4,8 +4,10 @@
 * [Deploy NodeJS + MongoDB + Nginx (CTM stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-NodeJS---MongoDB---Nginx-(CTM-stack))
 * [Deploy Hadoop cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Hadoop-cluster-(Data-Lake-stack))
 * [Deploy Kafka cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Kafka-cluster-(Data-Lake-stack))
+***
 * [Source code](https://github.com/sloopstash/kickstart-docker)
-* [Issues and support](https://github.com/sloopstash/kickstart-docker/issues)
 * [Pull requests](https://github.com/sloopstash/kickstart-docker/pulls)
-* [@sloopstash](https://github.com/sloopstash)
+* [Issues and support](https://github.com/sloopstash/kickstart-docker/issues)
+***
+* [sloopstash.com](https://sloopstash.com)
 

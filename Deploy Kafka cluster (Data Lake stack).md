@@ -23,7 +23,7 @@ $ export ENVIRONMENT=dev
 # Switch to Docker starter-kit directory.
 $ cd /opt/kickstart-docker
 
-# Provision OCI containers for Data Lake stack (Kafka cluster) workloads using Docker compose.
+# Provision OCI containers using Docker compose.
 $ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-s2 up -d
 ```
 
@@ -101,10 +101,10 @@ $ exit
 # Switch to Docker starter-kit directory.
 $ cd /opt/kickstart-docker
 
-# Stop OCI containers of Data Lake stack (Kafka cluster) workloads using Docker compose.
+# Stop OCI containers using Docker compose.
 $ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-s2 down
 
-# Restart OCI containers of Data Lake stack (Kafka cluster) workloads using Docker compose.
+# Restart OCI containers using Docker compose.
 $ sudo docker compose -f compose/data-lake/kafka/main.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-data-lake-s2 restart
 ```
 

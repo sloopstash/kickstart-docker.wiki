@@ -46,7 +46,7 @@ $ export ENVIRONMENT=dev
 # Switch to Docker starter-kit directory.
 $ cd /opt/kickstart-docker
 
-# Provision OCI containers for CTM stack workloads using Docker compose.
+# Provision OCI containers using Docker compose.
 $ sudo docker compose -f compose/ctm.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-ctm up -d
 ```
 
@@ -61,10 +61,10 @@ $ sudo docker compose -f compose/ctm.yml --env-file compose/${ENVIRONMENT^^}.env
 # Switch to Docker starter-kit directory.
 $ cd /opt/kickstart-docker
 
-# Stop OCI containers of CTM stack workloads using Docker compose.
+# Stop OCI containers using Docker compose.
 $ sudo docker compose -f compose/ctm.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-ctm down
 
-# Restart OCI containers of CTM stack workloads using Docker compose.
+# Restart OCI containers using Docker compose.
 $ sudo docker compose -f compose/ctm.yml --env-file compose/${ENVIRONMENT^^}.env -p sloopstash-${ENVIRONMENT}-ctm restart
 ```
 
