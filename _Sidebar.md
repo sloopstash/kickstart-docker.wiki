@@ -2,6 +2,7 @@
 * [Build OCI images](https://github.com/sloopstash/kickstart-docker/wiki/Build-OCI-images)
 * [Deploy Python + Redis + Nginx (CRM stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Python---Redis---Nginx-(CRM-stack))
 * [Deploy NodeJS + MongoDB + Nginx (CTM stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-NodeJS---MongoDB---Nginx-(CTM-stack))
+* [Deploy Ruby + PostgreSQL + Nginx (NTM stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Ruby---PostgreSQL---Nginx-(NTM-stack))
 * [Deploy Hadoop cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Hadoop-cluster-(Data-Lake-stack))
 * [Deploy Kafka cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Kafka-cluster-(Data-Lake-stack))
 ***
