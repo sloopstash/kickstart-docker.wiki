@@ -5,6 +5,7 @@
 * [Deploy Ruby + PostgreSQL + Nginx (NTM stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Ruby---PostgreSQL---Nginx-(NTM-stack))
 * [Deploy Hadoop cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Hadoop-cluster-(Data-Lake-stack))
 * [Deploy Kafka cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Kafka-cluster-(Data-Lake-stack))
+* [Deploy MongoDB replica cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-MongoDB-replica-cluster-(Data-Lake-stack))
 ***
 * [Source code](https://github.com/sloopstash/kickstart-docker)
 * [Pull requests](https://github.com/sloopstash/kickstart-docker/pulls)
