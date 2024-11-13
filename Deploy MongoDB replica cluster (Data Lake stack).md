@@ -33,7 +33,7 @@ $ sudo docker container exec -ti sloopstash-${ENVIRONMENT}-data-lake-s3-mongo-db
 # Access MongoDB shell.
 $ mongosh --port 7000
 
-# List MongoDB nodes.
+# Check status of MongoDB replica cluster.
 >> rs.status();
 >> exit
 

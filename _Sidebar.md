@@ -6,7 +6,7 @@
 * [Deploy Hadoop cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Hadoop-cluster-(Data-Lake-stack))
 * [Deploy Kafka cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Kafka-cluster-(Data-Lake-stack))
 * [Deploy MongoDB replica cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-MongoDB-replica-cluster-(Data-Lake-stack))
-* [Deploy Redis replica cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Redis-replica-cluster-(Data-Lake-stack))
+* [Deploy Redis cluster (Data Lake stack)](https://github.com/sloopstash/kickstart-docker/wiki/Deploy-Redis-cluster-(Data-Lake-stack))
 ***
 * [Source code](https://github.com/sloopstash/kickstart-docker)
 * [Pull requests](https://github.com/sloopstash/kickstart-docker/pulls)
